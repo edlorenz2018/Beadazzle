@@ -1,0 +1,150 @@
+.products {
+ margin-top: -140px; /* pull the cards up over the hero */
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  width: 100%;
+  padding: 0 80px;
+  z-index: 10; /* keep it above hero content if needed */
+  position: relative;
+  flex: wrap;
+   margin-bottom: 3rem;
+}
+
+.product-card {
+  background: rgb(241, 241, 241);
+  padding: 25px;
+  border-radius: 20px;
+  width:450px;  
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+   margin-bottom: 15px;
+  font-size: 1rem;
+  font-weight: 600; /* makes it bolder */
+  color: #333;
+}
+
+.product-card button {
+  padding: 8px 15px;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+/* Products Section Wrapper */
+.products-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+
+/* Phrase Section Container */
+.products-phrase-section {
+  margin-top: 60px;
+  display: flex;              /* enable flexbox */
+  justify-content: center;    /* center horizontally */
+  text-align: center;         /* center text inside */
+  padding: 0 20px;            /* small horizontal padding for smaller screens */
+}
+
+/* Phrase Box */
+.products-phrase {
+  max-width: 800px;           /* restrict width for readability */
+  font-size: 20px;
+  line-height: 1.6;
+  color: #000000;             /* text color */
+  margin: 0;                  /* remove left margin offsets */
+}
+
+/* Phrase Title */
+.products-phrase h2 {
+  font-size: 50px;
+  margin-bottom: 15px;
+  color: #f169bd;
+}
+
+/* Phrase Description */
+.products-phrase p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+  margin: 0;                  /* remove offsets */
+}
+
+/* Carousel Section */
+.bracelet-carousel-section {
+  margin-top: 80px;
+  padding: 0 80px;
+  display: flex;
+  justify-content: center;
+}
+
+.carousel-container {
+  max-width: 400px;
+  width: 100%;
+}
+
+.carousel-card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  position: relative;
+}
+
+.carousel-card img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.carousel-description h3 {
+  font-size: 22px;
+  color: #f169bd;
+  margin-bottom: 10px;
+}
+
+.carousel-description p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.carousel-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.carousel-buttons button {
+  background-color: #f169bd;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.carousel-buttons button:hover {
+  background-color: #e55aa6;
+}

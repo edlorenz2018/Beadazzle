@@ -1,0 +1,141 @@
+/* ================= HERO SECTION ================= */
+.hero {
+  height: 90vh;
+  width: 100%;
+  background-size: cover;            /* fills hero */
+  background-position: center;       /* center image */
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;           /* center horizontally */
+  align-items: center;               /* center vertically */
+  padding: 0 80px;                   /* side padding */
+  color: rgb(241, 105, 189);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Optional overlay */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);     /* 0 = no gray overlay */
+  z-index: 1;
+}
+
+/* Hero content container */
+.hero-content {
+  position: relative;
+  z-index: 2;                        /* above overlay */
+  max-width: 700px;                  /* slightly bigger for large screens */
+  width: 90%;                         /* responsive width */
+  display: flex;
+  flex-direction: column;
+  align-items: center;               /* horizontal center */
+  text-align: center;
+  padding: 0 20px;                   /* small padding for mobile */
+}
+
+/* Heading */
+.hero h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+/* Colored words inside heading */
+.hero h1 span.color-discover {
+  color: rgb(235, 57, 175);                /* color for "Discover" */
+}
+
+.hero h1 span.color-your {
+  color: #4ecdc4;                /* color for "Your" */
+}
+
+.hero h1 span.color-sparkle {
+  color: #f7b32b;                /* color for "Sparkle" */
+}
+
+/* Wrapper for paragraph + buttons */
+.hero-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #ffffff;                 /* text over hero background */
+  line-height: 1.6;
+}
+
+/* Buttons styling */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.primary-btn {
+  background: rgb(235, 57, 175);
+  color: black;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: #ffffff;
+}
+
+.secondary-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.secondary-btn:hover {
+  background: white;
+  color: black;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hero {
+    padding: 0 20px;
+    height: 80vh;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+}
