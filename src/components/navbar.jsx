@@ -9,9 +9,9 @@ const Navbar = () => {
       </div>
 
       <nav className="nav-links">
-        <a href="#">Product</a>
-        <a href="#">About</a>
-        <a href="#">Contact</a>
+        <a href="/product">Product</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
       </nav>
     </header>
   );
